@@ -1,23 +1,25 @@
 <div align="center">
   <img src="./logo.png" width="150" alt="Shaï Company Logo">
-  <h1>Welcome to Shaï Company Ltd 👋</h1>
+  <h1>Welcome to Shaï Company 👋</h1>
   <p><strong>Shaping the future across multiple dimensions.</strong></p>
 </div>
 
 ---
 
 ### 🚀 About Us
-**Shaï Company Ltd** is registered in **New Mexico (United States)** and in the **Bahamas**, and is based in **France**. We design, publish and operate applications for the web, iOS and Android.
+**Shaï Company** is based in **France**. We design, publish and operate applications for the web, iOS and Android.
 
 ### 🔭 Our Projects
 
-- 📈 **[Bitixe](https://app.bitixe.com)** — A crypto trading app for spot and perpetual markets.
-- ⛽ **Fuel Tracker** — A mobile app to find cheaper fuel, as well as service stations and EV charging points, using official open data.
-- 📚 **[NotiaNote](https://notianote.fr)** — A school notes app with universal connection to schools and universities. Also available on the [App Store](https://apps.apple.com/fr/app/notianote/id6758548199) and [Google Play](https://play.google.com/store/apps/details?id=com.dontbyshai.notianote).
-- 🗺️ **Love Map** — A mobile app (18+) for recording personal events on an interactive map, viewing statistics, and sharing them privately in encrypted groups.
+- 📚 **[NotiaNote](https://notianote.fr)** — A school life and notes app with universal connection to schools and universities. Also available on the [App Store](https://apps.apple.com/fr/app/notianote/id6758548199) and [Google Play](https://play.google.com/store/apps/details?id=com.dontbyshai.notianote).
+- 🏫 **NotiaNote Éducation** — The education-focused branch of the NotiaNote ecosystem for schools and institutions.
+- 🤖 **NotiaNote IA** — AI-powered study tools built into the NotiaNote ecosystem to help students learn and revise.
 - ⏳ **[Left To Live](https://apps.apple.com/fr/app/left-to-live/id6793693539)** — An iOS and Apple Watch app that turns your heart rate into a real-time countdown of the heartbeats you have left — a memento mori.
-- 🌐 **[Website](https://shaiscompany.com)** — The company website: [shaiscompany.com](https://shaiscompany.com).
-- 📦 **[Kairo](https://github.com/Shai-Company-Ltd/kairo)** — Archived; no longer maintained.
+- ⛽ **[Fuel Tracker](https://fueltracker.fr)** — A mobile app to find cheaper fuel, as well as service stations and EV charging points, using official open data.
+- 🚗 **[AutoTracker](https://autotracker.fr)** — A vehicle history report service by licence plate or VIN, part of the Tracker family alongside Fuel Tracker.
+- ⚽ **[ProbaGoal](https://probagoal.com)** — A football analytics and match probability app.
+- 🗺️ **Love Map** — A mobile app (18+) for recording personal events on an interactive map, viewing statistics, and sharing them privately in encrypted groups.
+- 🌐 **[Website](https://shaicompany.com)** — The company website: [shaicompany.com](https://shaicompany.com).
 
 ### 🛠 Tech Stack
 Here are some of the technologies we use to bring our ideas to life:
@@ -37,8 +39,8 @@ Here are some of the technologies we use to bring our ideas to life:
 
 ### 📬 How to Contact Us?
 Feel free to reach out to us for collaborations, projects, or just to say hi!
-- 📧 **Email**: [contact@shaiscompany.com](mailto:contact@shaiscompany.com)
-- 🌐 **Website**: [shaiscompany.com](https://shaiscompany.com)
+- 📧 **Email**: [contact@shaicompany.com](mailto:contact@shaicompany.com)
+- 🌐 **Website**: [shaicompany.com](https://shaicompany.com)
 
 ---
 <div align="center">
